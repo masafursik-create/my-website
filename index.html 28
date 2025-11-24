@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мій сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Ласкаво просимо на мій сайт!</h1>
+</header>
+
+<section class="content">
+    <p>Це проста веб-сторінка, створена для практичної роботи №28.</p>
+    <p>Вона містить базову розмітку HTML та стилі CSS.</p>
+    <p>Цей сайт буде опубліковано на GitHub Pages або Netlify.</p>
+</section>
+
+<footer>
+    <p>Автор: Студентка групи ___2 СОФА_____</p>
+</footer>
+
+</body>
+</html>
